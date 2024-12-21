@@ -98,7 +98,7 @@ def launch_setup(context, *args, **kwargs):
             on_exit=[EmitEvent(event=Shutdown())]
         )),
         rviz2_node,
-        static_tf,
+        #static_tf,
         move_group_node,
         robot_planner_node_launch
     ]
