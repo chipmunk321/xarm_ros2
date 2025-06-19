@@ -15,7 +15,7 @@ For simplified Chinese version: [简体中文版](./ReadMe_cn.md)
 - Foxy: [foxy](https://github.com/xArm-Developer/xarm_ros2/tree/foxy)
 - Galactic: [galactic](https://github.com/xArm-Developer/xarm_ros2/tree/galactic)
 - Humble: [humble](https://github.com/xArm-Developer/xarm_ros2/tree/humble)
-- Jazzy: [humble](https://github.com/xArm-Developer/xarm_ros2/tree/jazzy)
+- Jazzy: [jazzy](https://github.com/xArm-Developer/xarm_ros2/tree/jazzy)
 - Rolling: [rolling](https://github.com/xArm-Developer/xarm_ros2/tree/rolling)
 
 ## 2. Update History    
