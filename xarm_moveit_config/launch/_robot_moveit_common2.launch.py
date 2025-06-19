@@ -22,7 +22,7 @@ from launch.events import Shutdown
 
 def launch_setup(context, *args, **kwargs):
     prefix = LaunchConfiguration('prefix', default='')
-    attach_to = LaunchConfiguration('attach_to', default='world')
+    attach_to = LaunchConfiguration('attach_to', default='manupulator_link')
     attach_xyz = LaunchConfiguration('attach_xyz', default='"0 0 0"')
     attach_rpy = LaunchConfiguration('attach_rpy', default='"0 0 0"')
     no_gui_ctrl = LaunchConfiguration('no_gui_ctrl', default=False)
